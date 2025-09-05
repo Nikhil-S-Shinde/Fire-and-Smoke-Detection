@@ -1,0 +1,8 @@
+path: /kaggle/input/fire-smoke-dataset/data #root dir
+
+train: images/train
+val: images/val
+test: images/test
+
+nc: 2
+names: ['fire', 'smoke']
